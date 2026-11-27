@@ -15,3 +15,9 @@ class TransportService:
         self.__transport[transport_id] = transport
 
         return True
+
+    def calculate_transport_ride_cost(self, transport_id: int, ride_time: int, mileage: int = 0) -> int | float:
+        current_transport = self.__transport[transport_id]
+        ride_cost = current_transport.calculate_ride_cost(ride_time, mileage)
+
+        return ride_cost
