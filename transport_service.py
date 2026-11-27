@@ -9,7 +9,11 @@ class TransportService:
         return self.__transport
 
     def add_transport(self, transport: Transport) -> bool:
+        if not isinstance(transport, Transport):
+            return False
+
         transport_id = transport.get_id()
+
         if transport_id in self.__transport:
             return False
         self.__transport[transport_id] = transport
