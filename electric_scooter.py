@@ -11,3 +11,6 @@ class ElectricScooter(Transport):
         ride_cost = ride_time * self.get_rate()
 
         return ride_cost
+
+    def get_type_title(self) -> str:
+        return 'Электросамокат'
