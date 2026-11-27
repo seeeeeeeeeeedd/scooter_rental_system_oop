@@ -21,3 +21,7 @@ class TransportService:
         ride_cost = current_transport.calculate_ride_cost(ride_time, mileage)
 
         return ride_cost
+
+    def change_transport_status(self, transport_id: int, status: str) -> None:
+        current_transport = self.__transport[transport_id]
+        current_transport.change_technical_status(status)
