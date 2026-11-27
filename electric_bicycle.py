@@ -14,3 +14,6 @@ class ElectricBicycle(Transport):
         ride_cost = time_cost + mileage_cost
 
         return ride_cost
+
+    def get_type_title(self) -> str:
+        return 'Электровелосипед'
