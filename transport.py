@@ -22,3 +22,6 @@ class Transport(ABC):
 
     def get_rate(self) -> int:
         return self.__rate
+
+    def get_id(self) -> int:
+        return self.__id
