@@ -20,6 +20,10 @@ class Transport(ABC):
     def calculate_ride_cost(self, ride_time: int, mileage: int = 0) -> int | float:
         pass
 
+    @abstractmethod
+    def get_type_title(self) -> str:
+        pass
+
     def change_technical_status(self, new_status: str) -> None:
         if new_status not in self.TECHNICAL_STATUSES.values():
             raise ValueError(f'Некорректное техническое состояние: {new_status}')
