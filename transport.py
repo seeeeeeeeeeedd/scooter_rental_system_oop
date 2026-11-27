@@ -25,3 +25,6 @@ class Transport(ABC):
 
     def get_id(self) -> int:
         return self.__id
+
+    def get_technical_status(self) -> str:
+        return self.__technical_status
